@@ -48,7 +48,7 @@ override a role in the colour settings, and a widget built on roles follows.
 
 ## <a id="elements"></a>Palette elements
 
-Besides the roles, the terminal hands over every colour of its palette — 99 elements of the order book,
+Besides the roles, the terminal hands over every colour of its palette — 109 elements of the order book,
 the trades tape, the clusters, the chart and the window chrome. A variable's name is `--colibri-`
 followed by the element's name in hyphenated lower case. Elements are parts of the terminal's own
 drawing, not a vocabulary for widgets: a new terminal version may rename, add or remove one, and then
@@ -57,7 +57,7 @@ when you need exactly that terminal colour — the liquidation bubble from the t
 a fallback.
 
 <details>
-<summary>All 99 element variables</summary>
+<summary>All 109 element variables</summary>
 
 **Orderbook ladder**
 
@@ -126,6 +126,8 @@ a fallback.
 | `--colibri-footer-text` | Cluster volume text |
 | `--colibri-footer-time-bg` | Cluster time background |
 | `--colibri-footer-time-text` | Cluster time text |
+| `--colibri-cluster-delta-buy` | Cluster delta: buys |
+| `--colibri-cluster-delta-sell` | Cluster delta: sells |
 
 **Panel header & badges**
 
@@ -189,6 +191,7 @@ a fallback.
 | `--colibri-tab-hover` | Tab hover |
 | `--colibri-tab-attention` | Tab signal alert |
 | `--colibri-panel-divider` | Divider between panels |
+| `--colibri-tab-level-line` | Tab level |
 
 **Tab mark colours**
 
@@ -197,6 +200,18 @@ a fallback.
 | `--colibri-tab-mark-position` | Tab position mark |
 | `--colibri-tab-mark-limits` | Tab limit-order mark |
 | `--colibri-tab-mark-text` | Tab counter text |
+
+**Visual alerts**
+
+| Variable | Name in the colour settings |
+| --- | --- |
+| `--colibri-visual-alert-level` | Level reached (last price) |
+| `--colibri-visual-alert-order-filled` | Order filled |
+| `--colibri-visual-alert-trigger-filled` | Trigger order filled |
+| `--colibri-visual-alert-large-volume1` | Large volume 1 |
+| `--colibri-visual-alert-large-volume2` | Large volume 2 |
+| `--colibri-visual-alert-large-volume3` | Large volume 3 |
+| `--colibri-visual-alert-large-volume4` | Large volume 4 |
 
 </details>
 

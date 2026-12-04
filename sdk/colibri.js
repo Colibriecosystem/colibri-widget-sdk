@@ -86,6 +86,9 @@ export const ROUTES = [
   ["DELETE", "/signal-levels/triggered", false, "signalLevels"],
   ["DELETE", "/signal-levels/{id}", false, "signalLevels"],
   ["DELETE", "/signal-levels", false, "signalLevels"],
+  ["GET", "/markets/{exchange}/{symbol}/levels", false, "signalLevels"],
+  ["POST", "/markets/{exchange}/{symbol}/levels", false, "signalLevels"],
+  ["DELETE", "/markets/{exchange}/{symbol}/levels", false, "signalLevels"],
 ];
 
 /**
