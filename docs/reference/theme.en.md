@@ -48,7 +48,7 @@ override a role in the colour settings, and a widget built on roles follows.
 
 ## <a id="elements"></a>Palette elements
 
-Besides the roles, the terminal hands over every colour of its palette — 109 elements of the order book,
+Besides the roles, the terminal hands over every colour of its palette — 110 elements of the order book,
 the trades tape, the clusters, the chart and the window chrome. A variable's name is `--colibri-`
 followed by the element's name in hyphenated lower case. Elements are parts of the terminal's own
 drawing, not a vocabulary for widgets: a new terminal version may rename, add or remove one, and then
@@ -57,7 +57,7 @@ when you need exactly that terminal colour — the liquidation bubble from the t
 a fallback.
 
 <details>
-<summary>All 109 element variables</summary>
+<summary>All 110 element variables</summary>
 
 **Orderbook ladder**
 
@@ -98,6 +98,7 @@ a fallback.
 | `--colibri-mark-price-marker` | Mark price marker (MP) |
 | `--colibri-index-price-marker` | Index price marker (IP) |
 | `--colibri-liquidation-price-marker` | Liquidation price marker (LP) |
+| `--colibri-price-base-marker` | Price comparison marker |
 
 **Trades tape & liquidations**
 
