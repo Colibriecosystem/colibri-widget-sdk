@@ -172,6 +172,8 @@ The user sets them in the same dialog and may remove them altogether. An order o
 reaches the queue. Only new orders count: cancels and closes are never limited — otherwise a limit
 could trap the user in a position. A market order sized in coins (`sizeBase`) is valued at the current
 price; when there is no price yet, it is refused with the same code — send `sizeQuote`.
+A sell limit is valued at the higher of its own price and the current one, because below the market it
+fills at the market; with no current price it is refused too. A buy limit is valued at its own price.
 
 **The reply is the queue, not the venue.** Every call answers `{ status: "accepted" }` the moment the
 command is enqueued. The venue's answer arrives on the [`orders`](#channel-orders) channel (and on
